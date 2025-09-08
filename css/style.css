@@ -1,0 +1,19 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-image:linear-gradient(0,0,0,0.7);
+    background-color: black;
+}
+img{
+    min-height: 100vh;
+    width: 100%;
+}
+
+h1{
+    text-align: center;
+    color: rgb(255, 0, 0);
+}
+
